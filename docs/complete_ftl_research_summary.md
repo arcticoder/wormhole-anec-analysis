@@ -225,7 +225,6 @@ Next:      Phase C Week 2-3 - Quantum realizability + stability
    - Configuration optimizer
    - Status: **ACTIVE** (breakthrough achieved!)
 
-4. **Energy Repo**: [energy](https://github.com/arcticoder/energy)
    - Umbrella repository tracking all phases
    - Cross-project documentation
 
